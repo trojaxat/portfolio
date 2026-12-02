@@ -80,33 +80,10 @@
 
     <div class="cards">
 
-      <article class="card feature">
-        <div class="tag-row"><span class="tag">Game dev</span><span class="tag">Unreal Engine 5</span><span class="tag">C++</span></div>
-        <h3>Love Craft Wars</h3>
-        <p>A Lovecraftian roguelite FPS in the style of Roboquest, with 2-player online co-op on a listen server. Built in Unreal Engine 5 with the Gameplay Ability System: server-authoritative combat, a single damage pipeline, pooled spawns, data-asset driven tuning and an in-game admin mode.</p>
-        <ul class="bul">
-          <li>Layered module architecture enforced by pre-commit checks</li>
-          <li>Automation scripts for compiling, rebuilding and headless testing the editor</li>
-          <li>Hand-off pipeline for props, characters and level art</li>
-        </ul>
-      </article>
-
       <article class="card">
-        <div class="tag-row"><span class="tag">3D</span><span class="tag">Blender</span><span class="tag">Python</span></div>
-        <h3>Procedural character pipeline</h3>
-        <p>Scripted Blender pipeline that builds a fully rigged, game-ready character from concept art: skinned mesh, 53-joint Mixamo-style skeleton, hand sockets for weapons and looping animations, exported to GLB and FBX with a plain-Python verifier.</p>
-      </article>
-
-      <article class="card">
-        <div class="tag-row"><span class="tag">Pipeline</span><span class="tag">Unreal</span><span class="tag">Python</span></div>
-        <h3>Prop recovery &amp; catalogue</h3>
-        <p>Takes large marketplace scenes that cannot be split in the editor and turns them into single, ready-to-migrate props: Blender splitting, headless Unreal import, metadata, thumbnails and a browsable catalogue site. Downloads are treated as untrusted and handled safely.</p>
-      </article>
-
-      <article class="card">
-        <div class="tag-row"><span class="tag">AI</span><span class="tag">React</span><span class="tag">Node</span><span class="tag">Docker</span></div>
-        <h3>Photo-to-3D-to-mold pipeline</h3>
-        <p>A full-stack app that takes an uploaded photo through upscaling, depth relief and image-to-3D generation, then produces a printable two-part mold. React and Vite front end, Express API, Docker Compose deployment behind Traefik, with consent, takedown and age gates designed in from the start.</p>
+        <div class="tag-row"><span class="tag">Tooling</span><span class="tag">Python</span></div>
+        <h3>AI agent activity dashboard</h3>
+        <p>A local dashboard showing what AI coding agents did on a machine, so the work they do stays reviewable and auditable.</p>
       </article>
 
       <article class="card">
@@ -115,28 +92,25 @@
         <p>Self-hosted Ollama behind a terminal-styled React chat UI. Access is gated by Authentik SSO through Traefik forward-auth, so the app itself carries no auth logic. Includes deployment notes for Docker Compose and Coolify.</p>
       </article>
 
-      <article class="card">
-        <div class="tag-row"><span class="tag">Tooling</span><span class="tag">Python</span></div>
-        <h3>AI agent activity dashboard</h3>
-        <p>A local dashboard showing what AI coding agents did on a machine, so the work they do stays reviewable and auditable.</p>
-      </article>
-
-      <article class="card">
-        <div class="tag-row"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Procedural</span></div>
-        <h3>Simple Tree Generator</h3>
-        <p>Generates trees in Unity from a growth graph, with area-preserving branch splits, curvature-based mesh decimation and leaves drawn from an animation curve. No external textures required.</p>
-      </article>
-
-      <article class="card">
+      <article class="card linked">
         <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">Real time</span></div>
-        <h3>Scrum planning poker</h3>
-        <p>A lightweight real-time estimation app for agile teams, built in TypeScript.</p>
+        <h3><a class="cover" href="https://planning-poker.axeign.com" rel="noopener">Scrum planning poker <span aria-hidden="true">↗</span></a></h3>
+        <p>A lightweight real-time estimation app for agile teams, built in TypeScript. Click to try it live.</p>
+      </article>
+
+      <article class="card feature game">
+        <figure class="shot"><img src="love-craft-wars.jpg" width="1400" height="620" loading="lazy" alt="Love Craft Wars: first-person view down a lamplit cobbled street with a revolver in hand and a gothic HUD"><span class="wip">WIP</span></figure>
+        <div class="game-body">
+          <div class="tag-row"><span class="tag">Game dev</span><span class="tag">Unreal Engine 5</span><span class="tag">C++</span><span class="tag">Blender</span></div>
+          <h3>Love Craft Wars</h3>
+          <p>A Lovecraftian roguelite FPS with 2-player online co-op, in active development. Built in Unreal Engine 5 with the Gameplay Ability System and server-authoritative combat, backed by my own tooling: scripted Blender character rigging, automated editor builds and tests, and an asset pipeline for props and level art.</p>
+        </div>
       </article>
 
       <article class="card">
-        <div class="tag-row"><span class="tag">Data</span><span class="tag">Web</span></div>
-        <h3>Real Black Friday Deals</h3>
-        <p>A single-file, dark-mode-aware comparison page that filters genuine discounts from fake ones, in English and German.</p>
+        <div class="tag-row"><span class="tag">AI</span><span class="tag">React</span><span class="tag">Node</span><span class="tag">Docker</span></div>
+        <h3>Photo-to-3D-to-mold pipeline</h3>
+        <p>A full-stack app that takes an uploaded photo through upscaling, depth relief and image-to-3D generation, then produces a printable two-part mold. React and Vite front end, Express API, Docker Compose deployment behind Traefik, with consent, takedown and age gates designed in from the start.</p>
       </article>
 
       <article class="card">
